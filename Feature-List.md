@@ -14,7 +14,7 @@
 * Item can get removed from shopping cart
 * Item gets saved in shopping cart
 
-## 4. Customer Review Page (4/5, 2 days)
+## 4. Review CRUD (4/5, 2 days)
 * User can post reviews
 * User can view other users' reviews
 
