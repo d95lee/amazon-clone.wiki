@@ -25,7 +25,7 @@ Database Schema
 | name        | string    | not null, indexed              |
 | price       | bigint    | not null, indexed              |
 | description | string    | not null                       |
-| review_id   | string    | not null, indexed, foreign_key |
+| cart_id     | string    | not null, indexed, foreign_key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
