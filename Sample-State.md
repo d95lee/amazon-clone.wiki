@@ -1,5 +1,5 @@
 ```js
-{
+
 entities: {
   users: {
     1: {
@@ -67,6 +67,5 @@ entities: {
       user_id: 5,
     },
   }
- }
 }
 ```
