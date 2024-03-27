@@ -35,7 +35,7 @@ Database Schema
 + belongs_to :cart
 
 
-## `Carts`
+## `Cart_items`
 | **Column Name** | **Data Type** | **Details**            |
 |:------------|:----------|:-------------------------------|
 | id          | bigint    | not null, primary key          |
@@ -55,6 +55,7 @@ Database Schema
 | **Column Name** | **Data Type** | **Details**            |
 |:------------|:----------|:-------------------------------|
 | id          | bigint    | not null, primary key          |
+| content     | string    | not null, indexed              |
 | user_id     | bigint    | not null, indexed, foreign_key |
 | product_id  | bigint    | not null, indexed, foreign_key |
 | created_at  | datetime  | not null                       |
