@@ -6,8 +6,7 @@ Database Schema
 | id              | bigint    | not null, primary key          |  
 | email           | string    | not null, indexed, unique      |  
 | password_digest | string    | not null                       | 
-| session_token   | string    | not null, indexed, unique      |
-| cart_id         | bigint    | not null, indexed, foreign_key |    
+| session_token   | string    | not null, indexed, unique      | 
 | created_at      | datetime  | not null                       |   
 | updated_at      | datetime  | not null                       |   
 
@@ -25,7 +24,6 @@ Database Schema
 | name        | string    | not null, indexed              |
 | price       | bigint    | not null, indexed              |
 | description | string    | not null                       |
-| cart_id     | string    | not null, indexed, foreign_key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
