@@ -25,12 +25,13 @@ Database Schema
 | name        | string    | not null, indexed              |
 | price       | bigint    | not null, indexed              |
 | description | string    | not null                       |
-| review_id   | string    |                                |
+| review_id   | string    | not null, indexed, foreign_key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
 + index on name, price
 + has_many :users
++ has_many :reviews
 + belongs_to :cart
 
 
@@ -38,10 +39,28 @@ Database Schema
 | **Column Name** | **Data Type** | **Details**            |
 |:------------|:----------|:-------------------------------|
 | id          | bigint    | not null, primary key          |
+| quantity    | bigint    | indexed, foreign_key           |
 | user_id     | bigint    | not null, indexed, foreign_key |
+| product_id  | bigint    | not null, indexed, foreign_key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
++ foreign_key on user
++ foreign_key on product
++ belongs_to :user
++ has_many :products
+
+
+## `Reviews`
+| **Column Name** | **Data Type** | **Details**            |
+|:------------|:----------|:-------------------------------|
+| id          | bigint    | not null, primary key          |
+| user_id     | bigint    | not null, indexed, foreign_key |
+| product_id  | bigint    | not null, indexed, foreign_key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
 + index on user 
 + foreign_key on user
 + belongs_to :user
++ belongs_to :product
