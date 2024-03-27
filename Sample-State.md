@@ -44,17 +44,29 @@ entities: {
   cart: {
     1: {
       id: 1,
-      product: 'item 1',
-      userId: 3,
+      quantity: 5,
+      product_id: 4,
+      user_id: 3,
+      },
+    2: {
+      id: 2,
+      quantity: 10,
+      product_id: 5,
+      user_id: 6,
       }
     },
   review: {
+    1: {
+      id: 1,
+      product_id: 'item 1',
+      user_id: 1,
+    },
     2: {
       id: 2,
-      product: 'item 1',
-      userId: 1,
-    }
+      product_id: 6,
+      user_id: 5,
+    },
   }
-}
+ }
 }
 ```
