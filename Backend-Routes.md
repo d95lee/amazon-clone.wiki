@@ -1,7 +1,7 @@
 ## API Endpoints
 
 ### `users`
-+ >`GET /api/users` - Returns user profile with personal information
++ `GET /api/users` - Returns user profile with personal information
 + `POST /api/users` - Create account
 
 ### `session`
