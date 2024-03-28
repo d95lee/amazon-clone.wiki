@@ -14,3 +14,7 @@
 + `POST /api/cart` - Adds items to cart 
 + `PATCH /api/cart` - Edits items in cart 
 + `DELETE /api/cart` - Deletes items from cart
+
+### `products`
++ `GET /api/products` - Shows all products
++ `GET /api/products/:id` - Shows a specific product 
